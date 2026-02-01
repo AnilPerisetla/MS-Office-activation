@@ -1,0 +1,7 @@
+Steps to activate MS office when you are getting message as Product activation failed
+-------------------------------------------------------------------------------------
+Go to program files
+open MS office folder
+Navigate to Office16 and inside will see OSPPREARM Application (type)
+Right click on it and click on Run as administator for three times.
+After completion of above steps open Microsoft Excel
